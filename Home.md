@@ -2,6 +2,7 @@
 
 * [ ] Submit password and activate account
 * [ ] Multi-level selection for location field
-* [ ] More photo validation
 * [ ] Statistics for groups
+* [ ] More photo validation
+* [ ] Wechat authentication
 * [ ] Multiple classes and departments
