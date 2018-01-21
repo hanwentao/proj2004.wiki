@@ -1,6 +1,6 @@
 # TODO
 
-* [ ] Submit password and activate account
+* [x] Submit password and activate account
 * [ ] Multi-level selection for location field
 * [ ] Statistics for groups
 * [ ] More photo validation
